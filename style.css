@@ -1,0 +1,56 @@
+/* * is universal selector and for good practices hume margin or padding ko 0 set kra chahea
+ */
+ /* *{
+    margin:0;
+    padding:0;
+ } */
+h1{
+    background: aqua;
+    text-align: center;
+}
+#d1{
+    background-color: aquamarine;
+    text-align: center;
+    color: rgb(76, 23, 212);
+    font-size: 20px;
+   
+    /* font-style: italic; */
+    font-family: cursive;
+    line-height: 100px;
+    font-weight: 500px;
+    border-style: solid;
+    border-width: 5px;
+    border-color: brown;
+    border-radius: 10px;
+    border-top: 1000px;
+    border-bottom: 500px;
+    border-width: 10px;
+    width:1000px;
+height: 200px;
+padding: 180px;
+margin: 100px; ;
+}
+/* padding:20px 30px 40px 50px; // isme top ki 20 , right ki 30 , bottom ki 40 or left ki 50 padding set hogi */
+/* padding: 20px 30px; isme top bottom ki 20 or left right ki 30 set hogi padding */
+/* margin mai bhi same yhi system hai jaisa padding set krne mai hai */
+
+/* imp- box ke outside ka sara khel margin se hoga ,,, or andr ka saara kaam border or padding se  */
+
+/* content or border ke beech ki space is padding */
+/* border ke outside ka distance is margin */
+
+/* 
+imp 1) block elements come in new , extreme left to extrme right ,custom width and hight can be applicable to 
+it 
+custom margin and padding can also be applied in all directions
+
+2) inline elements come in same line , width - same as content lies ,custom w and h is not applicabe ,
+custom margin and padding is also no applicable but only horizontal margin can be applicable */
+
+/* inline elements - span, a */
+/* block elements - p,h etc */
+
+/* inline elements can be converted into block by using ( display:block) in css and vice versa 
+block is also converted into inline using display:inline  */
+
+/*3)  imp inline elements pr custom heigth or width add krne k lia - display:inline-block */

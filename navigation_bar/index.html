@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation-bar</title>
+</head>
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100%;
+    width: 100%;
+}
+#head{
+    display: flex;
+    /* align-items: ; */
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 30px;
+}
+.leftcontent img{
+    height: 34px;
+    width: 34px;
+    position: relative;
+    margin-bottom: 1000px;
+
+}
+.middlecontent a{
+text-decoration: none;
+margin: 10px;
+color: blue;
+font-size: 20px;
+text-align: center;
+
+}
+#contact{
+height: 40px;
+width: 110px;
+border: 1px solid black;
+border-radius: 5px;
+background-color: rgb(68, 68, 142);
+color: white;
+/* margin: 10px; */
+padding: 10px;
+}
+.leftcontent h1{
+    font-size: 35px;
+    /* margin-left: 45px; */
+   /* height: 100px; */
+   margin-bottom: 20px;
+   margin-left: 70px;
+   
+}
+</style>
+<body>
+    <header id="head">
+        <div class="leftcontent">
+            <h1>StudySync</h1>
+           <img src="9-Blue-HM3-min.jpg" alt="pen_image">
+          
+           
+        </div>
+        <div class="middlecontent">
+            <a href="#">Home</a>
+            <a href="#">Features</a>
+            <a href="#">Pricing</a>
+            <a href="#">Blog</a>
+            <a href="#">About</a>
+
+        </div>
+        <div class="endcontent">
+            <button id="contact">Contact us</button>
+        </div>
+
+    </header>
+</body>
+</html>

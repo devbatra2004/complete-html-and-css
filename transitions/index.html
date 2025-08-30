@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            height: 400px;
+            width: 400px;
+            background-color: lavender;
+            border: 2px solid black;
+            margin: 10px;
+            transition-property: all;
+            /* we can apply transition-property: in width height also; */
+            transition-duration: 5s;
+            /* transition-delay: 1s; */
+            transition-timing-function: linear;
+
+        }
+        .box:hover{
+            height: 900px;
+            width: 1200px;
+            background-color: rgb(253, 189, 211);
+        }
+    </style>
+</head>
+<body>
+    <!-- transition-ik style ki state se dusri state pr shift krna consists of one step where as animation
+     consists of multiplex complex stages -->
+     <div class="box"></div>
+</body>
+</html>

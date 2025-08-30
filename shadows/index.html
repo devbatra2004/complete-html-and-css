@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shadows</title>
+    <style>
+        img{
+            height: 300px;
+            width: 300px;
+        }
+        .container{
+            background-color: rgb(206, 213, 181);
+            border: 2px solid black;
+            height: 850px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .box{
+          height: 330px;
+          width: 300px;
+          border: 3px solid purple;   
+          background-color: rgb(87, 129, 98);
+          margin: 5px;
+          padding: 10px;
+          /* box-shadow: 5px -10px 2000px 200px lightcoral; */
+          box-shadow: 5px -10px 2000px 200px lightcoral , 5px -10px 2000px 200px rgb(63, 55, 107);
+        }
+        #head1{
+            text-shadow: 5px 3px 10px white;
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+    <img src="WhatsApp Image 2025-06-12 at 16.33.09.jpeg" alt="dev image">
+    <h id="head1">dev batra</h>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Neque libero voluptatem dolorem quaerat, veniam accusamus doloremque veritatis fuga,.</p>
+    </div></div>
+</body>
+</html>
+<!-- to apply shadow - x offset shadow , y offset shadow , blur radius , spread radius (kitne door tak chahea)
+and last color name  -->
+
+<!-- text shadow is same as box shadow but spread radius is not there -->

@@ -1,0 +1,48 @@
+img{
+    height: 300px;
+    width: 300px;
+    display: inline;
+    padding: 100px;
+    
+    border: 5px solid black;
+    margin-top: 50px;
+
+}
+#container{
+    background-color: aliceblue;
+    height: 2000px;
+    margin: 10px;
+    border: solid 5px black;
+
+}
+*{
+    background-color:rgb(241, 232, 250);
+    border: 5px solid rgb(160, 11, 163);
+   height: 1000px;
+    margin: 10px;
+}
+div{
+    border: 1px solid black;
+}
+/* .img2{ */
+   /* top: 100px;
+    position: relative;
+left: 200px; */
+/* } */
+/* .img1{ */
+    /* left: 100px;
+    position: absolute; */
+/* } */
+.img3{
+    position: fixed;
+}
+.img2{
+    position: sticky;
+    top: 100px;
+}
+
+/* position is very imp in relative positioning mai current window se positioning hote h  */
+/* left,rifht,top and bottom through and gap will me maintained */
+
+/* absolute positioning mai gap maintain nhi hoga , used for overlapping ik ke upr ik/\ */
+/* absolute is relative to its closest positioned or ancestor */
